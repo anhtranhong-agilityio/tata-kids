@@ -1,0 +1,33 @@
+:root {
+  --sky: #bfe6ff;
+  --sky-light: #e8f7ff;
+  --grass: #a8e6a1;
+  --ink: #2d3e50;
+
+  font-family: 'Nunito', system-ui, 'Segoe UI', Roboto, sans-serif;
+  color: var(--ink);
+  background: var(--sky-light);
+  color-scheme: light;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  overscroll-behavior: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
